@@ -12,7 +12,7 @@ public class ConvertToBinary
         String input = "";
         
         while(!input.equalsIgnoreCase("done")){
-            System.out.print("Enter an integer in [0, 214783647] or done to end:  ");
+            System.out.print("Enter an integer in [0, 2147483647] or done to end:  ");
             input = scnr.nextLine();
             if(!input.equalsIgnoreCase("done")){
                 int number = Integer.parseInt(input);
